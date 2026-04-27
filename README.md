@@ -23,3 +23,6 @@ npm run dev
 - Immutable state handling using Immer
 - Nested object updates
 - Array manipulation (add, update, delete)
+
+## Youtube 
+https://www.youtube.com/watch?v=dY9pNaCjHJE
